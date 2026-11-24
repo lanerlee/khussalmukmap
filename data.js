@@ -48,7 +48,7 @@ window.FACILITIES = [
     cost: "무료",
     hours: "확인 필요",
     info: "개인 학습 공간",
-    x: 2444, y: 700,
+    x: 2358, y: 545,
     split: { x: 2152, y: 528 }
   },
   {
@@ -59,7 +59,7 @@ window.FACILITIES = [
     cost: "무료",
     hours: "확인 필요",
     info: "소파, 테이블, 에어컨이 있는 휴게 및 모임 공간, 주로 자율전공학부 및 뿌리자전 학생 이용",
-    x: 2444, y: 700,
+    x: 2358, y: 545,
     split: { x: 2248, y: 528 }
   },
   {
@@ -70,7 +70,7 @@ window.FACILITIES = [
     cost: "무료",
     hours: "평일 09:00~22:00 / 주말·공휴일 09:00~21:00",
     info: "50평, 127명 수용, 화상회의 카메라, 마이크, 전동 스크린 등, 사전 가이드 확인 및 예약 필수, 1인 하루 최대 2시간",
-    x: 2444, y: 700,
+    x: 2358, y: 545,
     split: { x: 2404, y: 528 }
   },
   {
@@ -81,7 +81,7 @@ window.FACILITIES = [
     cost: "무료",
     hours: "평일 09:00~22:00 / 주말·공휴일 09:00~21:00",
     info: "50평, 130명 수용, 화상회의 카메라, 무선 마이크, 전동 스크린, 예약 필수, 1인 하루 최대 2시간",
-    x: 2444, y: 700,
+    x: 2358, y: 545,
     split: { x: 2216, y: 536 }
   },
   {
@@ -92,7 +92,7 @@ window.FACILITIES = [
     cost: "무료",
     hours: "평일 09:00~22:00 / 주말·공휴일 09:00~21:00",
     info: "28.6평, 50명 수용, 마이크, 모니터, 데스크탑, 예약 필수, 시험 기간 3주 전부터 24시간 개방",
-    x: 2444, y: 700,
+    x: 2358, y: 545,
     split: { x: 2280, y: 544 }
   },
   {
@@ -103,7 +103,7 @@ window.FACILITIES = [
     cost: "무료",
     hours: "평일 09:00~22:00 / 주말·공휴일 09:00~21:00",
     info: "28.6평, 50명 수용, 마이크, 모니터, 데스크탑, 예약 필수, 시험 기간 3주 전부터 24시간 개방",
-    x: 2444, y: 700,
+    x: 2358, y: 545,
     split: { x: 2440, y: 544 }
   },
   {
@@ -114,7 +114,7 @@ window.FACILITIES = [
     cost: "무료",
     hours: "평일 09:00~22:00 / 주말·공휴일 09:00~21:00",
     info: "12.2평, 22명 수용, 전동 스크린, 팀당 하루 최대 2시간, 예약 필수, 시험 기간 3주 전부터 24시간 개방",
-    x: 2444, y: 700,
+    x: 2358, y: 545,
     split: { x: 2432, y: 620 }
   },
   {
@@ -125,7 +125,7 @@ window.FACILITIES = [
     cost: "아메리카노 1,500원 등",
     hours: "확인 필요",
     info: "다양한 음료 판매",
-    x: 2444, y: 700,
+    x: 2358, y: 545,
     split: { x: 2456, y: 688 }
   },
   {
@@ -180,7 +180,41 @@ window.FACILITIES = [
     cost: "무료",
     hours: "확인 필요",
     info: "소파와 테이블이 있는 휴게 공간",
-    x: 1134, y: 1370
+    x: 1134, y: 1370,
+    split: { x: 1134, y: 1345 }
+  },
+  {
+    name: "강의실 장소 대여",
+    category: "study",
+    building: "생활과학대학",
+    location: "생활과학대학",
+    cost: "무료",
+    hours: "확인 필요",
+    info: "장소 사용 신청서 작성 필요",
+    x: 1134, y: 1370,
+    split: { x: 1124, y: 1416 }
+  },
+  {
+    name: "장비 대여",
+    category: "welfare",
+    building: "생활과학대학",
+    location: "생활과학대학",
+    cost: "무료",
+    hours: "확인 필요",
+    info: "물품 대여/반납 대장 작성 필요",
+    x: 1134, y: 1370,
+    split: { x: 1186, y: 1416 }
+  },
+  {
+    name: "KHUreative LAB",
+    category: "study",
+    building: "생활과학대학",
+    location: "생활과학대학",
+    cost: "무료",
+    hours: "확인 필요",
+    info: "OPEN LAB",
+    x: 1134, y: 1370,
+    split: { x: 1150, y: 1305 }
   },
   {
     name: "도넛팩토리 본점",
@@ -221,7 +255,7 @@ window.FACILITIES = [
     location: "청운관 지하 2층",
     cost: "천원의 아침밥 1,000원 / 중식·석식 단품 2,500~5,500원 / 일반식 5,500~7,500원 / 간편식 500~3,500원",
     hours: "조식 08:30~10:00 / 중식 11:00~14:30 / 석식 17:00~18:30 / 간편식 09:00~10:00",
-    info: "학식당",
+    info: "학식당, 천원의 아침밥 선착순 30명",
     x: 1330, y: 1790,
     split: { x: 1344, y: 1824 }
   },
@@ -322,6 +356,44 @@ window.FACILITIES = [
     info: "휴식 공간, 외부 음식 반입 금지",
     x: 1790, y: 958,
     split: { x: 1880, y: 1032 }
+  },
+  {
+    name: "중앙박물관",
+    category: "study",
+    building: "중앙도서관",
+    location: "중앙도서관 4층",
+    cost: "무료",
+    hours: "확인 필요",
+    x: 1790, y: 958,
+    split: { x: 1720, y: 1080 }
+  },
+  {
+    name: "자연사박물관",
+    category: "study",
+    location: "자연사박물관",
+    cost: "무료",
+    hours: "확인 필요",
+    info: "기간에 따라 다른 전시를 무료로 관람 가능",
+    x: 2444, y: 682
+  },
+  {
+    name: "경영대학 로비",
+    category: "study",
+    building: "오비스홀",
+    location: "오비스홀 로비",
+    cost: "확인 필요",
+    hours: "확인 필요",
+    x: 2512, y: 1050
+  },
+  {
+    name: "푸른솔 학식당",
+    category: "food",
+    building: "푸른솔문화관",
+    location: "푸른솔문화관",
+    cost: "천원의 아침 1,000원",
+    hours: "확인 필요",
+    info: "학식당, 천원의 아침 선착순 100명",
+    x: 2448, y: 1758
   }
 ];
 
@@ -394,7 +466,7 @@ window.BUILDINGS = [
     {"name": "노천극장", "red": false, "shapes": [], "label": {"x": 2210, "y": 1150, "anchor": "middle", "size": 32, "lines": ["노천극장"]}},
     {"name": "선동호", "red": false, "shapes": [], "label": {"x": 727, "y": 1699, "anchor": "middle", "size": 32, "lines": ["선동호"]}},
     {"name": "정문", "red": false, "shapes": [], "label": {"x": 1603, "y": 2185, "anchor": "middle", "size": 32, "lines": ["정문"]}},
-    {"name": "후문", "red": false, "shapes": [], "label": {"x": 2310, "y": 455, "anchor": "start", "size": 32, "lines": ["후문"]}}
+    {"name": "후문", "red": false, "shapes": [], "label": {"x": 2248, "y": 398, "anchor": "middle", "size": 32, "lines": ["후문"]}}
 ];
 
 /* ---------------------------------------------------------------------
