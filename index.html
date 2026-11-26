@@ -334,6 +334,14 @@ header {
     8:['01110','10001','10001','01110','10001','10001','01110'],
     9:['01110','10001','10001','01111','00001','00010','01100']
   };
+  // 3×5 픽셀 숫자 (두 자리 번호용)
+  const SMALL_DIGITS = {
+    0:['111','101','101','101','111'], 1:['010','110','010','010','111'],
+    2:['111','001','111','100','111'], 3:['111','001','111','001','111'],
+    4:['101','101','111','001','001'], 5:['111','100','111','001','111'],
+    6:['111','100','111','101','111'], 7:['111','001','010','010','010'],
+    8:['111','101','111','101','111'], 9:['111','101','111','001','111']
+  };
   function runsPath(cells) { // cells: Set of "x,y" → 가로 줄 단위 path
     const rows = {};
     for (const k of cells) { const [x, y] = k.split(',').map(Number); (rows[y] ||= []).push(x); }
@@ -382,8 +390,16 @@ header {
     }
     let digit = '';
     if (count) {
-      const n = Math.min(count, 9), rows = DIGITS[n], cells = new Set();
-      rows.forEach((r, y) => [...r].forEach((c, x) => { if (c === '1') cells.add(`${x + 5},${y + 6}`); }));
+      const cells = new Set();
+      if (count <= 9) {
+        DIGITS[count].forEach((r, y) => [...r].forEach((c, x) => { if (c === '1') cells.add(`${x + 5},${y + 6}`); }));
+      } else {
+        // 두 자리 수(10~99): 별 안에 들어가도록 작은 3×5 숫자 두 개를 나란히
+        const s = String(Math.min(count, 99));
+        [...s].forEach((d, i) => SMALL_DIGITS[d].forEach((r, y) => [...r].forEach((c, x) => {
+          if (c === '1') cells.add(`${x + 4 + i * 4},${y + 7}`);
+        })));
+      }
       digit = `<path d="${runsPath(cells)}" fill="#fff"/>`;
     }
     return `<svg viewBox="0 0 ${GW} ${GH}" preserveAspectRatio="none" aria-hidden="true">${body}${digit}</svg>`;

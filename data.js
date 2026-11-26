@@ -44,7 +44,7 @@ window.FACILITIES = [
     name: "자율전공학부 열람실",
     category: "study",
     building: "(구)한의과대학관",
-    location: "(구)한의과대학관",
+    location: "(구)한의과대학관 2층",
     cost: "무료",
     hours: "확인 필요",
     info: "개인 학습 공간",
@@ -58,7 +58,7 @@ window.FACILITIES = [
     location: "(구)한의과대학관",
     cost: "무료",
     hours: "확인 필요",
-    info: "소파, 테이블, 에어컨이 있는 휴게 및 모임 공간, 주로 자율전공학부 및 뿌리자전 학생 이용",
+    info: "소파, 테이블, 에어컨이 있는 휴게 및 모임 공간, 주로 자율전공학부 및 뿌리자전 학생이 이용",
     x: 2358, y: 545,
     split: { x: 2248, y: 528 }
   },
@@ -195,7 +195,7 @@ window.FACILITIES = [
     split: { x: 1124, y: 1416 }
   },
   {
-    name: "장비 대여",
+    name: "물품 대여",
     category: "welfare",
     building: "생활과학대학",
     location: "생활과학대학",
@@ -227,6 +227,39 @@ window.FACILITIES = [
     x: 1520, y: 1910
   },
   {
+    name: "408호(컴퓨터실)",
+    category: "study",
+    building: "청운관",
+    location: "청운관 4층",
+    cost: "무료",
+    hours: "확인 필요",
+    info: "컴퓨터 이용 가능",
+    x: 1330, y: 1790,
+    split: { x: 1318, y: 1772 }
+  },
+  {
+    name: "학생생활지원Zone",
+    category: "welfare",
+    building: "청운관",
+    location: "청운관 1층",
+    cost: "무료",
+    hours: "확인 필요",
+    info: "미래인재센터, 학생지원센터, 의료공제회, 글로벌입학팀, 정보처가 모여 있음",
+    x: 1330, y: 1790,
+    split: { x: 1344, y: 1704 }
+  },
+  {
+    name: "장애학생 지원센터&휴게실",
+    category: ["welfare", "study"],
+    building: "청운관",
+    location: "청운관 1층",
+    cost: "무료",
+    hours: "09:00~17:30",
+    info: "지원센터에서는 장애학생의 수업 편의 및 학습 능력 향상을 위한 다양한 제도를 마련하며, 휴게실은 안전가드가 있는 침대 등을 갖춰 휴식권을 보장함",
+    x: 1330, y: 1790,
+    split: { x: 1352, y: 1780 }
+  },
+  {
     name: "KHU Creative Camp",
     category: "study",
     building: "청운관",
@@ -249,7 +282,18 @@ window.FACILITIES = [
     split: { x: 1368, y: 1728 }
   },
   {
-    name: "청운관식당",
+    name: "복사실",
+    category: "welfare",
+    building: "청운관",
+    location: "청운관 지하 1층",
+    cost: "유료",
+    hours: "08:30~19:00",
+    info: "저렴한 가격으로 복사 및 출력 서비스를 이용할 수 있음",
+    x: 1330, y: 1790,
+    split: { x: 1314, y: 1884 }
+  },
+  {
+    name: "청운관 학생식당",
     category: "food",
     building: "청운관",
     location: "청운관 지하 2층",
@@ -260,12 +304,45 @@ window.FACILITIES = [
     split: { x: 1344, y: 1824 }
   },
   {
+    name: "텀블러 세척기",
+    category: "welfare",
+    building: "청운관",
+    location: "청운관 지하 2층 학생식당 퇴식구 정수기 옆",
+    cost: "무료",
+    hours: "확인 필요",
+    info: "LG myCup 텀블러 세척기, 옆에 세척 안내 스탠드가 세워져 있음",
+    x: 1330, y: 1790,
+    split: { x: 1408, y: 1832 }
+  },
+  {
+    name: "여학생휴게실",
+    category: "study",
+    building: "청운관",
+    location: "청운관 지하 2층 B209호",
+    cost: "무료",
+    hours: "09:00~18:00",
+    info: "소파와 수면실 존재",
+    x: 1330, y: 1790,
+    split: { x: 1376, y: 1876 }
+  },
+  {
+    name: "헬스장",
+    category: "welfare",
+    building: "청운관",
+    location: "청운관 지하 3층",
+    cost: "무료",
+    hours: "2026년 11월~12월 운영 기준, 15:00~17:30 / 18:00~20:30",
+    info: "경희 가족 대상, 사전 신청 및 회원증 발급, 타임별 50명 제한, 실내 운동화 필수",
+    x: 1330, y: 1790,
+    split: { x: 1432, y: 1888 }
+  },
+  {
     name: "카페 늘품",
     category: ["study", "food"],
     building: "호텔관광대학",
     location: "호텔관광대학 지하 1층 B103호 외식조리학과식음료실습실",
     cost: "아메리카노 Small 1,000원",
-    hours: "확인 필요",
+    hours: "월~목 09:00~16:00",
     info: "저렴한 음료 판매, 음료 1잔당 로투스 비스킷 1개 제공",
     x: 1088, y: 1578
   },
@@ -287,7 +364,7 @@ window.FACILITIES = [
     location: "학생회관 103호",
     cost: "무료",
     hours: "확인 필요",
-    info: "온라인 심리검사, 대면 심리상담 및 결과 해석, 신청 필요",
+    info: "스트레스탄력성척도(SRI), 직업적성검사(Holland) 등 다양한 온라인 심리검사, 대면 심리상담 및 결과 해석, 신청 필요",
     x: 2620, y: 1628,
     split: { x: 2500, y: 1588 }
   },
@@ -297,8 +374,8 @@ window.FACILITIES = [
     building: "학생회관",
     location: "학생회관 201호",
     cost: "무료",
-    hours: "매주 월요일 19시를 제외하고 이용 가능",
-    info: "여러 개의 세미나실, 일부 세미나실 중앙운영위원회 일정에 따라 이용 제한 가능",
+    hours: "확인 필요",
+    info: "여러 개의 세미나실, 자율 세미나실은 매주 월요일 19시를 제외하고 이용 가능, 일부 세미나실 중앙운영위원회 일정에 따라 이용 제한 가능",
     x: 2620, y: 1628,
     split: { x: 2624, y: 1592 }
   },
@@ -309,20 +386,9 @@ window.FACILITIES = [
     location: "학생회관",
     cost: "무료",
     hours: "확인 필요",
-    info: "중앙동아리 활동 공간, 총동아리연합회를 통해 배정 필요",
+    info: "중앙동아리 활동 공간, 총동아리연합회를 통한 배정 필요",
     x: 2620, y: 1628,
     split: { x: 2588, y: 1620 }
-  },
-  {
-    name: "청운관 헬스장",
-    category: "welfare",
-    building: "청운관",
-    location: "청운관",
-    cost: "무료",
-    hours: "2026년 11월~12월 운영 기준, 15:00~17:30 / 18:00~20:30",
-    info: "경희 가족 대상, 사전 신청 및 회원증 발급, 타임별 50명 제한, 실내 운동화 필수",
-    x: 1330, y: 1790,
-    split: { x: 1432, y: 1888 }
   },
   {
     name: "제1·2·3·4열람실 및 집중열람실",
@@ -340,7 +406,7 @@ window.FACILITIES = [
     category: "study",
     building: "중앙도서관",
     location: "중앙도서관 1·2층",
-    cost: "확인 필요",
+    cost: "무료",
     hours: "홈페이지 참조",
     info: "그룹 학습 및 회의 공간",
     x: 1790, y: 958,
@@ -353,7 +419,7 @@ window.FACILITIES = [
     location: "중앙도서관 2층 매점 옆",
     cost: "무료",
     hours: "확인 필요",
-    info: "휴식 공간, 외부 음식 반입 금지",
+    info: "취식 공간, 외부 음식 반입 금지",
     x: 1790, y: 958,
     split: { x: 1880, y: 1032 }
   },
@@ -381,8 +447,9 @@ window.FACILITIES = [
     category: "study",
     building: "오비스홀",
     location: "오비스홀 로비",
-    cost: "확인 필요",
+    cost: "무료",
     hours: "확인 필요",
+    info: "쉴 수 있는 소파와 테이블 존재",
     x: 2512, y: 1050
   },
   {
@@ -394,6 +461,16 @@ window.FACILITIES = [
     hours: "확인 필요",
     info: "학식당, 천원의 아침 선착순 100명",
     x: 2448, y: 1758
+  },
+  {
+    name: "문과대 복사실",
+    category: "welfare",
+    building: "문과대학",
+    location: "문과대학",
+    cost: "유료",
+    hours: "평일 08:20~17:30",
+    info: "링·책 제본, 포스터, 브로슈어, 자료 출력, 복사, 스캔, 코팅, 학위논문 제작, 편집, 학회지 제작 가능",
+    x: 2296, y: 900
   }
 ];
 
