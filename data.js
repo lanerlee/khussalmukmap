@@ -285,7 +285,7 @@ window.FACILITIES = [
     name: "복사실",
     category: "welfare",
     building: "청운관",
-    location: "청운관 지하 1층",
+    location: "청운관 지하 1층 B110호",
     cost: "유료",
     hours: "08:30~19:00",
     info: "저렴한 가격으로 복사 및 출력 서비스를 이용할 수 있음",
